@@ -1,0 +1,2 @@
+# PythonJournalPractice
+Noob just practice
