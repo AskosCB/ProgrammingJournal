@@ -1,22 +1,14 @@
 
 
-
-
-
-
 user_name = "Peter"
-user_age = float(20)
+user_password = "LogicalNumbers21@"
 
+user_name_input = input("Enter username:")
+user_password_input = input("Enter password:")
 
-type(user_name)
-
-print(type(user_name))
-print(type(user_age))
-
-
-user_age = int(user_age)
-
-user_age += int(5)
-
-print(type(user_age))
-print(user_age)
+while user_name_input != user_name or user_password_input != user_password:
+    print("Your account was not recognized, please try again")
+    user_name_input = input("Enter username:")
+    user_password_input = input("Enter password:")
+else:
+    print(f"Your acces is granted, welcome back {user_name}")
